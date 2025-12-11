@@ -158,32 +158,33 @@ Follow the below instructions for preparation and uploading of assets into Wordp
 ### **Uploading Assets to WordPress**
 
 1. Log in to the WordPress administration panel.  
-   ![][image1]
+   ![](https://github.com/thesamfang/poparazzi/blob/950b325efa5481425ccff0f458a2566e3a0ce195/images/press-kit/image5.png)
 
-2. From the left navigation panel, select **Media \> Add New**.  
-   ![][image2]
+2. From the left navigation panel, select **Media \> Add Media File**.  
+   ![](https://github.com/thesamfang/poparazzi/blob/950b325efa5481425ccff0f458a2566e3a0ce195/images/press-kit/image9.png)
 
 3. Drag and drop image, video, and document files, or select **Add Media File**.  
-   ![][image3]
+   ![](https://github.com/thesamfang/poparazzi/blob/950b325efa5481425ccff0f458a2566e3a0ce195/images/press-kit/image1.png)
 
      
      
 4. Click each uploaded file to edit its **Title**, **Caption**, and **Alt Text** fields, filling in appropriate metadata for each piece of uploaded media.  
-   ![][image4]
+   ![](https://github.com/thesamfang/poparazzi/blob/950b325efa5481425ccff0f458a2566e3a0ce195/images/press-kit/image6.png)
 
 5. Verify that all assets display correctly and are free of upload errors by selecting ‘View’ in the Media Library page.  
-   ![][image5]
+   ![](https://github.com/thesamfang/poparazzi/blob/950b325efa5481425ccff0f458a2566e3a0ce195/images/press-kit/image11.png)
 
 ### **Creating the Press Kit Page**
 
 1. Navigate to **Pages \> Page**.  
-   ![][image6]
+   ![](https://github.com/thesamfang/poparazzi/blob/950b325efa5481425ccff0f458a2566e3a0ce195/images/press-kit/image15.png)
+
 
 2. Enter the appropriate title as per the style guide in the top text box  (e.g., “Press Kit – *Series Name*” or “Press Kit \- *Movie Name*”).  
-   ![][image7]
+   ![](https://github.com/thesamfang/poparazzi/blob/950b325efa5481425ccff0f458a2566e3a0ce195/images/press-kit/image17.png)
 
 3. On the right hand sidebar, under ‘Page Attributes’ select ‘Press Release Hub’ from the ‘Parent’ dropdown box.  
-   ![][image8]  
+   ![](https://github.com/thesamfang/poparazzi/blob/950b325efa5481425ccff0f458a2566e3a0ce195/images/press-kit/image2.png) 
      
 4. In the content writing area for the page, include:
 
@@ -191,7 +192,7 @@ Follow the below instructions for preparation and uploading of assets into Wordp
    * The short synopsis/overview  
    * Relevant embargo information or release dates
 
-     ![][image9]  
+     ![](https://github.com/thesamfang/poparazzi/blob/950b325efa5481425ccff0f458a2566e3a0ce195/images/press-kit/image14.png)
        
        
 5. Create a **Press Release / Downloads section**:
@@ -203,15 +204,15 @@ Follow the below instructions for preparation and uploading of assets into Wordp
 
    * Insert promotional stills using a gallery block  
    * Select all the relevant images. If necessary per style guide, create multiple galleries for each image type (e.g. character art, production stills, logos, etc.)  
-   * Add captions and alt text for each item if this step was not already followed as per 7.2.
+   * Add captions and alt text for each item if this step was not already followed.
 
-     ![][image10]
+     ![](https://github.com/thesamfang/poparazzi/blob/950b325efa5481425ccff0f458a2566e3a0ce195/images/press-kit/image12.png)
 
 7. Add a **Video section**:
 
    * Embed trailer from YouTube/Vimeo by pasting the link into the text area. It will automatically embed.
 
-     ![][image11]
+     ![](https://github.com/thesamfang/poparazzi/blob/950b325efa5481425ccff0f458a2566e3a0ce195/images/press-kit/image18.png)
 
    * Ensure video plays with correct subtitles when previewing the press release. If subtitles are not working properly, please refer to the style guide for how to correctly embed the subtitles as per YouTube/Vimeo platform guidelines.
 
@@ -220,7 +221,7 @@ Follow the below instructions for preparation and uploading of assets into Wordp
    * For MOVIES: Director, Writer, Main Cast  
    * For TELEVISION: Series Creator, Showrunner, Main Cast (Max 5 persons)
 
-     ![][image12]
+     ![](https://github.com/thesamfang/poparazzi/blob/950b325efa5481425ccff0f458a2566e3a0ce195/images/press-kit/image16.png)
 
 9. Add **Campaign Social Assets** (if provided):
 
@@ -228,20 +229,21 @@ Follow the below instructions for preparation and uploading of assets into Wordp
    * Relevant Social handles  
    * Proper internal promotional assets (eg. Graphics with quotes from critics for sharing on social media, etc.)
 
-     ![][image13]  
+     ![](https://github.com/thesamfang/poparazzi/blob/950b325efa5481425ccff0f458a2566e3a0ce195/images/press-kit/image3.png) 
      
 
 ### **Adding the Proper Permalink**
 
 1. Under **Permalink**, enter a clean, descriptive URL (e.g., `series-name-press-kit`).  
-   ![][image14]
+   ![](https://github.com/thesamfang/poparazzi/blob/950b325efa5481425ccff0f458a2566e3a0ce195/images/press-kit/image20.png)
 
 ### **Scheduling and Publishing**
 
 1. While in the **Edit Page** section of the Press Kit, refer to the **Publish** settings box, usually located at the top right.
 
 2. In the ‘Publish’ box, select the current date for press kits that can go live without delay or click **Edit** to elect the proper date from the dropdown boxes if an embargo exists for the project.  
-   ![][image15]![][image16]
+   ![](https://github.com/thesamfang/poparazzi/blob/950b325efa5481425ccff0f458a2566e3a0ce195/images/press-kit/image8.png)
+![](https://github.com/thesamfang/poparazzi/blob/950b325efa5481425ccff0f458a2566e3a0ce195/images/press-kit/image19.png)
 
 3. If scheduling for an embargo:
 
@@ -250,13 +252,13 @@ Follow the below instructions for preparation and uploading of assets into Wordp
    * Communicate with PR staff to confirm timing if not clear in the project’s press materials.
 
 4. Click **Publish** or **Schedule** to finish working with a draft, or if updating a previously released press kit, **Update**.  
-   ![][image17]![][image18]  
+   ![](https://github.com/thesamfang/poparazzi/blob/950b325efa5481425ccff0f458a2566e3a0ce195/images/press-kit/image10.png)![](https://github.com/thesamfang/poparazzi/blob/950b325efa5481425ccff0f458a2566e3a0ce195/images/press-kit/image4.png)  
 5. Once finished, copy the live URL, which appears under the title text area, and share with the appropriate distribution group.  
    * If the project is embargoed and scheduled, share the URL of the Wordpress backend URL for the page instead.
 
-     ![][image19]
+     ![](https://github.com/thesamfang/poparazzi/blob/950b325efa5481425ccff0f458a2566e3a0ce195/images/press-kit/image13.png)
 
-     ![][image20]
+     ![](https://github.com/thesamfang/poparazzi/blob/950b325efa5481425ccff0f458a2566e3a0ce195/images/press-kit/image7.png)
 
 # Troubleshooting
 
