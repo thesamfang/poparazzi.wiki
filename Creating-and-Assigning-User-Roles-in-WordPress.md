@@ -151,7 +151,7 @@ Before starting this task, confirm:
 | User does not receive welcome email | Email delivery issue | Instruct user to check spam folder or provide Wordpress login link so they can reset the password |
 | Role not saving | Insufficient permissions | Confirm you have admin access |
 | User cannot see press content | Role too restrictive | Upgrade to Editor or Author as appropriate, or verify that necessary press content is actually published and not embargoed. |
-|  |  |  |
+
 
 # **Security Notes**
 
