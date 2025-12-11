@@ -8,7 +8,7 @@ This wiki serves as a central resource for team members, PR firms, and other col
 
 ## 📄 Available Documentation
 
-### 🔹 [[Press Kit Production Workflow](https://github.com/thesamfang/poparazzi/wiki/Publishing-a-Digital-Press-Kit-in-WordPress-for-Entertainment-&-PR-Launch)]
+### 🔹 [Press Kit Production Workflow](https://github.com/thesamfang/poparazzi/wiki/Publishing-a-Digital-Press-Kit-in-WordPress-for-Entertainment-&-PR-Launch)
 A detailed guide outlining how PR and content teams create, review, and publish digital press kits within the Press Wire system.
 
 ### 🔹 [Creating and Assigning User Roles in WordPress](./Creating-and-Assigning-User-Roles-in-WordPress)
