@@ -1,4 +1,4 @@
-<center>![POParazzi logo](https://github.com/thesamfang/poparazzi/blob/d6951b4f9e53838d5933ab28a0cb2535c8fdb36e/poparazzipurple.png)</center>
+![POParazzi logo](https://github.com/thesamfang/poparazzi/blob/d6951b4f9e53838d5933ab28a0cb2535c8fdb36e/poparazzipurple.png)
 
 Welcome to the official documentation hub for **POParazzi Press Wire**, an entertainment-focused content management workflow designed for handling digital press kits, media assets, and user permissions across a WordPress-powered site.
 
