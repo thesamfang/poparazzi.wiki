@@ -1,5 +1,7 @@
 # POParazzi Press Wire — Documentation Hub
 
+![POParazzi logo](https://github.com/thesamfang/poparazzi/blob/d6951b4f9e53838d5933ab28a0cb2535c8fdb36e/poparazzipurple.png)
+
 Welcome to the official documentation hub for **POParazzi Press Wire**, an entertainment-focused content management workflow designed for handling digital press kits, media assets, and user permissions across a WordPress-powered site.
 
 This wiki serves as a central resource for team members, PR firms, and other collaborators working within the Press Wire ecosystem to share entertainment content. Whether you're preparing a multimedia press kit for a major comeback campaign that needs a spotlight or working directly on POParazzi's team assigning access levels in the backend, this hub provides clear, practical, and specific guides tailored for your needs.
