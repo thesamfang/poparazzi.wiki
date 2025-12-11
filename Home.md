@@ -18,7 +18,7 @@ A task-oriented reference for administrators managing user access levels across 
 
 ---
 
-## 🎯 Purpose of This Repository
+## 🎯 Purpose
 
 The POParazzi Press Wire exists to:
 
