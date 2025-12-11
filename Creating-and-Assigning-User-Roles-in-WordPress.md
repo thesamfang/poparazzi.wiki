@@ -43,7 +43,7 @@ Before starting this task, confirm:
 1. From the left navigation menu, select **Users**.
 
 2. Select **Add User**.  
-   ![](https://github.com/thesamfang/poparazzi/blob/2c7f6f6cb5c25e0fa1e72f1aa7ce6ddd8ec3ecdd/images/image2.png)
+   ![](https://github.com/thesamfang/poparazzi/blob/2c7f6f6cb5c25e0fa1e72f1aa7ce6ddd8ec3ecdd/images/image8.png)
 
 ✅ **Expected Outcome:** The “Add New User” form appears.
 
@@ -59,7 +59,7 @@ Before starting this task, confirm:
 
 5. Make sure Wordpress has automatically generated a **Strong** password for the user.
 
-   ![](https://github.com/thesamfang/poparazzi/blob/2c7f6f6cb5c25e0fa1e72f1aa7ce6ddd8ec3ecdd/images/image3.png)
+   ![](https://github.com/thesamfang/poparazzi/blob/2c7f6f6cb5c25e0fa1e72f1aa7ce6ddd8ec3ecdd/images/image2.png)
 
 ✅ **Expected Outcome:** User profile fields are populated correctly.
 
@@ -79,7 +79,7 @@ Before starting this task, confirm:
 
    * Select **Subscriber** for legal or executive reviewers needing view-only access
 
-     ![](https://github.com/thesamfang/poparazzi/blob/2c7f6f6cb5c25e0fa1e72f1aa7ce6ddd8ec3ecdd/images/image4.png)
+     ![](https://github.com/thesamfang/poparazzi/blob/2c7f6f6cb5c25e0fa1e72f1aa7ce6ddd8ec3ecdd/images/image9.png)
 
 ✅ **Expected Outcome:** The correct role appears selected in the Role dropdown.
 
@@ -89,7 +89,7 @@ Before starting this task, confirm:
 
 2. Select **Add User**.
 
-   ![](https://github.com/thesamfang/poparazzi/blob/2c7f6f6cb5c25e0fa1e72f1aa7ce6ddd8ec3ecdd/images/image5.png)
+   ![](https://github.com/thesamfang/poparazzi/blob/2c7f6f6cb5c25e0fa1e72f1aa7ce6ddd8ec3ecdd/images/image9.png)
 
 ✅ **Expected Outcome:**
 
@@ -104,7 +104,7 @@ Before starting this task, confirm:
 
 1. From the WordPress dashboard, select **Users \> All Users**.
 
-   ![](https://github.com/thesamfang/poparazzi/blob/2c7f6f6cb5c25e0fa1e72f1aa7ce6ddd8ec3ecdd/images/image6.png)
+   ![](https://github.com/thesamfang/poparazzi/blob/2c7f6f6cb5c25e0fa1e72f1aa7ce6ddd8ec3ecdd/images/image4.png)
 
 ✅ **Expected Outcome:** A full list of existing users appears.
 
@@ -114,7 +114,7 @@ Before starting this task, confirm:
 
 2. Select **Edit** under the username.
 
-   ![](https://github.com/thesamfang/poparazzi/blob/2c7f6f6cb5c25e0fa1e72f1aa7ce6ddd8ec3ecdd/images/image7.png)
+   ![](https://github.com/thesamfang/poparazzi/blob/2c7f6f6cb5c25e0fa1e72f1aa7ce6ddd8ec3ecdd/images/image6.png)
 
 ✅ **Expected Outcome:** The user’s profile page opens.
 
@@ -124,7 +124,7 @@ Before starting this task, confirm:
 
 2. Select the new role.
 
-   ![](https://github.com/thesamfang/poparazzi/blob/2c7f6f6cb5c25e0fa1e72f1aa7ce6ddd8ec3ecdd/images/image8.png)
+   ![](https://github.com/thesamfang/poparazzi/blob/2c7f6f6cb5c25e0fa1e72f1aa7ce6ddd8ec3ecdd/images/image3.png)
 
 ✅ **Expected Outcome:** The updated role displays correctly.
 
@@ -133,7 +133,7 @@ Before starting this task, confirm:
 1. Scroll to the bottom of the page.
 
 2. Select **Update User**.  
-   ![](https://github.com/thesamfang/poparazzi/blob/2c7f6f6cb5c25e0fa1e72f1aa7ce6ddd8ec3ecdd/images/image9.png)
+   ![](https://github.com/thesamfang/poparazzi/blob/2c7f6f6cb5c25e0fa1e72f1aa7ce6ddd8ec3ecdd/images/image7.png)
 
 ✅ **Expected Outcome:** A confirmation message appears indicating the profile was updated.
 
